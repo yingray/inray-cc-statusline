@@ -1,0 +1,41 @@
+{
+  "name": "inray-cc-statusline",
+  "version": "0.1.0",
+  "description": "Share a curated Claude Code statusline + config by safely copying it into ~/.claude.",
+  "bin": {
+    "inray-cc-statusline": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "payload",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/smoke.js",
+    "doctor": "node bin/cli.js doctor"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "statusline",
+    "anthropic",
+    "dotfiles",
+    "cli",
+    "terminal"
+  ],
+  "author": "Ray Lu <lu.yingray@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yingray/inray-cc-statusline.git"
+  },
+  "homepage": "https://github.com/yingray/inray-cc-statusline#readme",
+  "bugs": {
+    "url": "https://github.com/yingray/inray-cc-statusline/issues"
+  }
+}
